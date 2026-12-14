@@ -1,4 +1,4 @@
-// Select DOM elements
+
 const profileCard = document.getElementById("profileCard");
 const profileImage = document.getElementById("profileImage");
 const profileName = document.getElementById("profileName");
@@ -9,7 +9,7 @@ const updateRoleBtn = document.getElementById("updateRoleBtn");
 const toggleStatusBtn = document.getElementById("toggleStatusBtn");
 const changeImageBtn = document.getElementById("changeImageBtn");
 
-// Task 1: Update Name and Role
+
 updateNameBtn.addEventListener("click", () => {
   const newName = prompt("Enter a new name:");
   if (newName !== null && newName.trim() !== "") {
@@ -24,12 +24,12 @@ updateRoleBtn.addEventListener("click", () => {
   }
 });
 
-// Task 2: Toggle Active Status
+
 toggleStatusBtn.addEventListener("click", () => {
   profileCard.classList.toggle("active-status");
 });
 
-// Task 3: Change Profile Image (Bonus)
+
 changeImageBtn.addEventListener("click", () => {
   const newImageUrl = prompt("Enter a new image URL:");
   if (newImageUrl !== null && newImageUrl.trim() !== "") {
